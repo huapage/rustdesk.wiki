@@ -17,7 +17,8 @@ rust and vcpkg installation is similar to the sciter version one, but need to sp
 3. vcpkg install need to run in RustDesk source code root folder, since there is a vcpkg.json file to define the versions of different modules.
 
 4. Need to generate bridge
-%USERPROFILE%\.cargo\bin\flutter_rust_bridge_codegen --rust-input .\src\flutter_ffi.rs --dart-output .\flutter\lib\generated_bridge.dart --c-output .\src\bridge_generated.h
+
+    %USERPROFILE%\\.cargo\bin\flutter_rust_bridge_codegen --rust-input .\\src\flutter_ffi.rs --dart-output .\\flutter\lib\generated_bridge.dart --c-output .\\src\bridge_generated.h
 
 If generate failed can try the following commands in rustdesk\flutter folder.
 
@@ -29,14 +30,20 @@ call flutter pub cache clean
 
 call flutter pub get
 
-A flutter\.dart_tool folder will be created. 
+A flutter\\.dart_tool folder will be created. 
 
 The following files will be generated:
+
 (
+
 src\bridge_generated.rs
+
 src\bridge_generated.io.rs
+
 flutter\lib\generated_bridge.dart
+
 flutter\lib\generated_bridge.freezed.dart
+
 )
 
 5. Can use the following command to build:
@@ -46,4 +53,7 @@ python3 ./build.py --portable --hwcodec --flutter --vram --skip-portable-pack
 6. Can use the following command to run:
 start flutter\build\windows\x64\runner\Release\rustdesk.exe
 
-7. If you want to build debug version, you can copy build.py to build_debug.py, remove the --release in cargo command line ( by default cargo will build debug version ) and adjust some folder names.
+7. If you want to build debug version, you can copy build.py to build_debug.py, remove the --release in cargo command line ( by default cargo will build debug version ) and adjust some folder names.\
+
+A sample build_debug.py: 
+[build_debug.py.txt](https://github.com/user-attachments/files/18752473/build_debug.py.txt)
