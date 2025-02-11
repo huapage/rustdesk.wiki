@@ -20,11 +20,17 @@ rust and vcpkg installation is similar to the sciter version one, but need to sp
 %USERPROFILE%\.cargo\bin\flutter_rust_bridge_codegen --rust-input .\src\flutter_ffi.rs --dart-output .\flutter\lib\generated_bridge.dart --c-output .\src\bridge_generated.h
 
 If generate failed can try the following commands in rustdesk\flutter folder.
+
 call flutter pub upgrade
+
 call flutter clean
+
 call flutter pub cache clean
+
 call flutter pub get
+
 A flutter\.dart_tool folder will be created. 
+
 The following files will be generated:
 (
 src\bridge_generated.rs
