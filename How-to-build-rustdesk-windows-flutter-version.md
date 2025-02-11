@@ -10,9 +10,12 @@ Sample log:
 Current RustDesk version is 1.3.7
 
 1. git checkout https://github.com/rustdesk/rustdesk.git --recursive
+
 rust and vcpkg installation is similar to the sciter version one, but need to specify the exact version.
 
 2. rust version can use 1.75.0.
+
+From the build log, LLVM version is 15.0.6
 
 3. vcpkg install need to run in RustDesk source code root folder, since there is a vcpkg.json file to define the versions of different modules.
 
