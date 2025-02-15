@@ -14,6 +14,7 @@ Current RustDesk version is 1.3.7
 rust and vcpkg installation is similar to the sciter version one, but need to specify the exact version.
 
 2. rust version can use 1.75.0.
+Refer to [How-to-install-rustc-1.75.0](https://github.com/huapage/rustdesk/wiki/How-to-install-rustc-1.75.0)
 
 From the build log, LLVM version is 15.0.6
 
