@@ -78,4 +78,5 @@ RustDeskTempTopMostWindow\x64\Release\WindowInjection.dll
 
 (5) Run "{sanbox_root}\python3 ./build.py --portable --hwcodec --flutter --vram"
 
-(6) {sandbox_root}\rustdesk_portable.exe will be generated
+(6) {sandbox_root}\target\release\deps\rustdesk_portable_packer.exe will be generated
+An installer will also be generated rustdesk-x.y.z-install.exe  ( x.y.z is the version ).
