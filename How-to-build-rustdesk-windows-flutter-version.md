@@ -61,3 +61,20 @@ start flutter\build\windows\x64\runner\Release\rustdesk.exe
 
 A sample build_debug.py: 
 [build_debug.py.txt](https://github.com/user-attachments/files/18752473/build_debug.py.txt)
+
+8. To build a portable executable
+
+(1) pip3 should be in path ( e.g. Add "C:\Python312\Scripts" to path if pip3 is in "C:\Python312\Scripts\pip3.exe" )
+
+(2) from "{sanbox_root}\.github\workflows\third-party-RustDeskTempTopMostWindow.yml"
+git clone https://github.com/rustdesk-org/RustDeskTempTopMostWindow RustDeskTempTopMostWindow
+Build with visual studio 2002, x64 release build, can get a DLL. ( Or run the official release, get the DLL from %localappdata%\rustdesk )
+RustDeskTempTopMostWindow\x64\Release\WindowInjection.dll
+
+(3) Put the DLL to {sanbox_root}\flutter\build\windows\x64\runner\Release\
+
+(4) Can also get usbmmidd_v2 folder from official release, and put to {sanbox_root}\flutter\build\windows\x64\runner\Release\
+
+(5) Run "{sanbox_root}\python3 ./build.py --portable --hwcodec --flutter --vram"
+
+(6) {sandbox_root}\rustdesk_portable.exe will be generated
