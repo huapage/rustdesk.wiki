@@ -62,6 +62,7 @@ start flutter\build\windows\x64\runner\Release\rustdesk.exe
 A sample build_debug.py: 
 [build_debug.py.txt](https://github.com/user-attachments/files/18752473/build_debug.py.txt)
 
+
 8. To build a portable executable
 
 (1) pip3 should be in path ( e.g. Add "C:\Python312\Scripts" to path if pip3 is in "C:\Python312\Scripts\pip3.exe" )
