@@ -18,7 +18,7 @@ Current installation options:
 2) Customize installation
 3) Cancel installation
 
->2
+> 2
 
 I'm going to ask you the value of each of these installation options.
 You may simply press the Enter key to leave unchanged.
@@ -45,7 +45,7 @@ Current installation options:
 1) Proceed with selected options (default - just press enter)
 2) Customize installation
 3) Cancel installation
->1
+> 1
 
 C:\install>rustc --version
 rustc 1.75.0 (82e1608df 2023-12-21)
