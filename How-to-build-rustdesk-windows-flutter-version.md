@@ -80,3 +80,21 @@ RustDeskTempTopMostWindow\x64\Release\WindowInjection.dll
 
 (6) {sandbox_root}\target\release\deps\rustdesk_portable_packer.exe will be generated
 An installer will also be generated rustdesk-x.y.z-install.exe  ( x.y.z is the version ).
+
+-----------------------------------------------------------------------------------------------------------------
+
+For flutter, some files are stored in: %localappdata%\Pub\Cache
+If you need to build RustDesk 1.3.2 and 1.3.7 in the same machine, since they use different flutter version, the Pub folder is also different.
+In environment variable, need to set FLUTTER_ROOT to different folder. e.g. 1.3.7 can be C:\hostedtoolcache\windows\flutter\stable-3.24.5-x64.
+1.3.2 can be C:\Users\user\fvm\versions\3.19.6.
+Can use fvm install more versions of flutter.
+Need to add flutter.bat to path, e.g. C:\Users\user\fvm\versions\3.19.6\bin .
+
+Document related to fvm:
+https://fvm.app/documentation/getting-started/installation
+https://github.com/leoafarias/fvm/releases/download/3.2.0/fvm-3.2.0-windows-x64.zip
+https://fvm.app/documentation/guides/basic-commands
+fvm list 
+fvm install [version]
+e.g. 
+fvm install 3.19.6
