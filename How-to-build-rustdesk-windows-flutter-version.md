@@ -109,3 +109,4 @@ fvm install [version]
 e.g. 
 
 fvm install 3.19.6
+fvm install 3.24.5 --setup
