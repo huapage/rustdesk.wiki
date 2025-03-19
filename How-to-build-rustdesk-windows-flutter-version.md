@@ -88,7 +88,7 @@ If you need to build RustDesk 1.3.2 and 1.3.7 in the same machine, since they us
 
 In environment variable, need to set FLUTTER_ROOT to different folder. e.g. 1.3.7 can be C:\hostedtoolcache\windows\flutter\stable-3.24.5-x64.
 
-1.3.2 can be C:\Users\user\fvm\versions\3.19.6.
+1.3.2 can be C:\Users\[your_user_name]\fvm\versions\3.19.6 ( %USERPROFILE%\fvm\versions\3.19.6 ).
 
 Can use fvm install more versions of flutter.
 
