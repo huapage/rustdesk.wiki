@@ -45,6 +45,7 @@ Current installation options:
 1) Proceed with selected options (default - just press enter)
 2) Customize installation
 3) Cancel installation
+
 `>1`
 
 C:\install>rustc --version
