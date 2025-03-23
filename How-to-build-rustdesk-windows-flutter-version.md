@@ -113,7 +113,9 @@ flutter\lib\generated_bridge.freezed.dart
 )
 
 5. Can use the following command to build:
-python3 ./build.py --portable --hwcodec --flutter --vram --skip-portable-pack
+
+`python3 ./build.py --portable --hwcodec --flutter --vram --skip-portable-pack`
+
 ( in windows can copy python.exe to python3.exe if you already installed python3 )
 
 6. Can use the following command to run:
