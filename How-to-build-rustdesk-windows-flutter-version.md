@@ -9,7 +9,7 @@ Sample log:
 
 Current RustDesk version is 1.3.7
 
-1. git checkout https://github.com/rustdesk/rustdesk.git --recursive
+1. git clone https://github.com/rustdesk/rustdesk.git --branch 1.3.7 --single-branch --recursive
 
 rust and vcpkg installation is similar to the sciter version one, but need to specify the exact version.
 
