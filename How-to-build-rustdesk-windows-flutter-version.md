@@ -27,21 +27,29 @@ Install to default folder is better. Some tool will check the default install lo
 
 env setting:
 
-VCPKG_DEFAULT_BINARY_CACHE=C:\vcpkg_cache
+`VCPKG_DEFAULT_BINARY_CACHE=C:\vcpkg_cache`
 
-VCPKG_DEFAULT_HOST_TRIPLET=x64-windows-static
+`VCPKG_DEFAULT_HOST_TRIPLET=x64-windows-static` ( Needed )
 
-VCPKG_ROOT=C:\vcpkg
+`VCPKG_ROOT=C:\vcpkg`  ( Needed )
 
-RUNVCPKG_VCPKG_ROOT_OUT=C:\vcpkg
+`RUNVCPKG_VCPKG_ROOT_OUT=C:\vcpkg`  ( Not sure if needed )
+
+`VCPKG_INSTALLED_DIR=c:\vcpkg\installed`  (Not sure if needed )
 
 Add C:\vcpkg to path.
 
 
 command line (Can run in Git Bash): 
 
-`vcpkg install --recurse --clean-after-build --x-install-root c:\vcpkg\install --triplet x64-windows-static`
+`vcpkg install --recurse --clean-after-build --x-install-root c:\vcpkg\installed --triplet x64-windows-static`
 (get from build log of GitHub )
+
+Original log:
+
+runVcpkgFormatString: [`install`, `--recurse`, `--clean-after-build`, `--x-install-root`, `$[env.VCPKG_INSTALLED_DIR]`, `--triplet`, `$[env.VCPKG_DEFAULT_TRIPLET]`]
+
+The --x-install-root possible not needed, the default one is c:\vcpkg\installed
 
 https://github.com/microsoft/vcpkg.git
 
