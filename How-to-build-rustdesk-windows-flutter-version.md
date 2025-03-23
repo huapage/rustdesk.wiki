@@ -29,6 +29,7 @@ cargo install flutter_rust_bridge_codegen --version 1.80.1 --features "uuid" --l
 
 `%USERPROFILE%\.cargo\bin\flutter_rust_bridge_codegen --rust-input .\src\flutter_ffi.rs --dart-output .\flutter\lib\generated_bridge.dart --c-output .\src\bridge_generated.h`
 
+This part need LLVM was already installed.
 
 Assume you are building RustDesk 1.3.2
 
