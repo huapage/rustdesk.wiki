@@ -22,6 +22,10 @@ From the build log, LLVM version is 15.0.6
 
 4. Need to generate bridge
 
+(The command line comes from 4_run-flutter-nightly-build _ generate-bridge _ generate_bridge (x86_64-unknown-linux-gnu, ubuntu-20.04).txt gitbhub build log )
+
+cargo install flutter_rust_bridge_codegen --version 1.80.1 --features "uuid" --locked
+
     %USERPROFILE%\\.cargo\bin\flutter_rust_bridge_codegen --rust-input .\\src\flutter_ffi.rs --dart-output .\\flutter\lib\generated_bridge.dart --c-output .\\src\bridge_generated.h
 
 Assume you are building RustDesk 1.3.2
