@@ -33,6 +33,8 @@ VCPKG_DEFAULT_HOST_TRIPLET=x64-windows-static
 
 VCPKG_ROOT=C:\vcpkg
 
+Add C:\vcpkg to path.
+
 
 command line (Can run in Git Bash): 
 
