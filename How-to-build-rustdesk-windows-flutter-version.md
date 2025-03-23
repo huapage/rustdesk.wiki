@@ -27,7 +27,9 @@ https://github.com/llvm/llvm-project/releases/download/llvmorg-15.0.6/LLVM-15.0.
 
 https://github.com/microsoft/vcpkg.git
 
-commit hash: 6f29f12e82a8293156836ad81cc9bf5af41fe836  ( for RustDesk 1.3.7 )
+commit hash: 6f29f12e82a8293156836ad81cc9bf5af41fe836  ( tag 2025.01.13, for RustDesk 1.3.7 )
+
+commit hash: 1de2026f28ead93ff1773e6e680387643e914ea1  ( tag 2024.07.12, for RustDesk 1.3.2 )
 
 
 4. Need to generate bridge
