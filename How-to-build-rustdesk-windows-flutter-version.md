@@ -26,7 +26,7 @@ From the build log, LLVM version is 15.0.6
 
 cargo install flutter_rust_bridge_codegen --version 1.80.1 --features "uuid" --locked
 
-%USERPROFILE%\.cargo\bin\flutter_rust_bridge_codegen --rust-input .\src\flutter_ffi.rs --dart-output .\flutter\lib\generated_bridge.dart --c-output .\src\bridge_generated.h
+`%USERPROFILE%\.cargo\bin\flutter_rust_bridge_codegen --rust-input .\src\flutter_ffi.rs --dart-output .\flutter\lib\generated_bridge.dart --c-output .\src\bridge_generated.h`
 
 
 Assume you are building RustDesk 1.3.2
