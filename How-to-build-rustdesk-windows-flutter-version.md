@@ -20,6 +20,9 @@ From the build log, LLVM version is 15.0.6 ( Rust 1.3.2 and 1.3.7 both use LLVM 
 
 https://github.com/llvm/llvm-project/releases/download/llvmorg-15.0.6/LLVM-15.0.6-win64.exe
 
+Install to default folder is better. Some tool will check the default install location.
+
+
 3. vcpkg install need to run in RustDesk source code root folder, since there is a vcpkg.json file to define the versions of different modules.
 
 `vcpkg install --recurse --clean-after-build --x-install-root c:\vcpkg\install --triplet x64-windows-static`
