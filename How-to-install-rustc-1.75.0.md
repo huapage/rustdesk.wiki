@@ -49,4 +49,5 @@ Current installation options:
 `>1`
 
 C:\install>rustc --version
+
 rustc 1.75.0 (82e1608df 2023-12-21)
