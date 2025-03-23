@@ -34,7 +34,7 @@ VCPKG_DEFAULT_HOST_TRIPLET=x64-windows-static
 VCPKG_ROOT=C:\vcpkg
 
 
-command line: 
+command line (Can run in Git Bash): 
 
 `vcpkg install --recurse --clean-after-build --x-install-root c:\vcpkg\install --triplet x64-windows-static`
 (get from build log of GitHub )
