@@ -48,6 +48,11 @@ Assume you are building RustDesk 1.3.2
 If you are building RustDesk 1.3.7
 
 `FLUTTER_ROOT=C:\hostedtoolcache\windows\flutter\stable-3.24.5-x64`
+or
+`C:\Users\user\fvm\versions\3.24.5`
+
+Also add path
+`C:\Users\user\fvm\versions\3.24.5\bin`
 
 
 If generate failed can try the following commands in rustdesk\flutter folder.
