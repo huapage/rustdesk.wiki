@@ -27,12 +27,17 @@ From the build log, LLVM version is 15.0.6
 Assume you are building RustDesk 1.3.2
 
 (
+
 Need to specify FLUTTER_ROOT=C:\Users\user\fvm\versions\3.19.6
+
 Need to add flutter.bat to path C:\Users\user\fvm\versions\3.19.6\bin;%path%
 
 Can use fvm to install flutter
+
 https://github.com/leoafarias/fvm/releases/download/3.2.0/fvm-3.2.0-windows-x64.zip
+
 fvm install 3.19.6 --setup
+
 )
 
 If generate failed can try the following commands in rustdesk\flutter folder.
