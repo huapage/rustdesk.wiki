@@ -33,6 +33,8 @@ VCPKG_DEFAULT_HOST_TRIPLET=x64-windows-static
 
 VCPKG_ROOT=C:\vcpkg
 
+RUNVCPKG_VCPKG_ROOT_OUT=C:\vcpkg
+
 Add C:\vcpkg to path.
 
 
