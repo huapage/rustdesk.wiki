@@ -33,17 +33,22 @@ Assume you are building RustDesk 1.3.2
 
 (
 
-Need to specify FLUTTER_ROOT=C:\Users\user\fvm\versions\3.19.6
+`Need to specify FLUTTER_ROOT=C:\Users\user\fvm\versions\3.19.6`
 
-Need to add flutter.bat to path C:\Users\user\fvm\versions\3.19.6\bin;%path%
+`Need to add flutter.bat to path C:\Users\user\fvm\versions\3.19.6\bin;%path%`
 
-Can use fvm to install flutter
+`Can use fvm to install flutter`
 
-https://github.com/leoafarias/fvm/releases/download/3.2.0/fvm-3.2.0-windows-x64.zip
+`https://github.com/leoafarias/fvm/releases/download/3.2.0/fvm-3.2.0-windows-x64.zip`
 
-fvm install 3.19.6 --setup
+`fvm install 3.19.6 --setup`
 
 )
+
+If you are building RustDesk 1.3.7
+
+`FLUTTER_ROOT=C:\hostedtoolcache\windows\flutter\stable-3.24.5-x64`
+
 
 If generate failed can try the following commands in rustdesk\flutter folder.
 
