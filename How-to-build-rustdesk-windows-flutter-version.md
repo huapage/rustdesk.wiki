@@ -25,6 +25,17 @@ Install to default folder is better. Some tool will check the default install lo
 
 3. vcpkg install need to run in RustDesk source code root folder, since there is a vcpkg.json file to define the versions of different modules.
 
+env setting:
+
+VCPKG_DEFAULT_BINARY_CACHE=C:\vcpkg_cache
+
+VCPKG_DEFAULT_HOST_TRIPLET=x64-windows-static
+
+VCPKG_ROOT=C:\vcpkg
+
+
+command line: 
+
 `vcpkg install --recurse --clean-after-build --x-install-root c:\vcpkg\install --triplet x64-windows-static`
 (get from build log of GitHub )
 
