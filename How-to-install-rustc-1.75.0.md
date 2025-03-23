@@ -1,3 +1,6 @@
+https://static.rust-lang.org/rustup/dist/x86_64-pc-windows-msvc/rustup-init.exe
+
+
 Microsoft Windows [Version 10.0.19045.5487]
 (c) Microsoft Corporation. All rights reserved.
 
