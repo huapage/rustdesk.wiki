@@ -17,12 +17,16 @@ rust and vcpkg installation is similar to the sciter version one, but need to sp
 Refer to [How-to-install-rustc-1.75.0](https://github.com/huapage/rustdesk/wiki/How-to-install-rustc-1.75.0)
 
 From the build log, LLVM version is 15.0.6 ( Rust 1.3.2 and 1.3.7 both use LLVM 15.0.6 )
+
 https://github.com/llvm/llvm-project/releases/download/llvmorg-15.0.6/LLVM-15.0.6-win64.exe
 
 3. vcpkg install need to run in RustDesk source code root folder, since there is a vcpkg.json file to define the versions of different modules.
-vcpkg install --recurse --clean-after-build --x-install-root c:\vcpkg\install --triplet x64-windows-static
+
+`vcpkg install --recurse --clean-after-build --x-install-root c:\vcpkg\install --triplet x64-windows-static`
 (get from build log of GitHub )
+
 https://github.com/microsoft/vcpkg.git
+
 commit hash: 6f29f12e82a8293156836ad81cc9bf5af41fe836  ( for RustDesk 1.3.7 )
 
 
